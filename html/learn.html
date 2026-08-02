@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Data Buku</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan defer untuk memastikan DOM siap sebelum script berjalan -->
+    <script src="form.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h2 class="title">Aplikasi Data Buku</h2>
+        
+        <form id="buku-form">
+            <div class="form-group">
+                <label for="judul">Judul Buku</label>
+                <input type="text" id="judul" name="judul" placeholder="Masukkan judul buku..." required>
+            </div>
+            
+            <div class="form-group">
+                <label for="penulis">Penulis</label>
+                <input type="text" id="penulis" name="penulis" placeholder="Masukkan nama penulis..." required>
+            </div>
+            
+            <button type="submit" class="btn-save">Simpan Data</button>
+        </form>
+
+        <div class="table-container">
+            <table id="buku-table">
+                <thead>
+                    <tr>
+                        <th>ID Buku</th>
+                        <th>Judul Buku</th>
+                        <th>Penulis</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="buku-tbody">
+                    <!-- Data akan ditambahkan di sini oleh JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
